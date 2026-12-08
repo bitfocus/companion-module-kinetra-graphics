@@ -113,12 +113,17 @@ export function presetDefinitions(
 		})
 	if (sources.length) structure.push({ id: 'sources', name: 'Sources', definitions: sources })
 
-	// The show: Clear all, PANIC, Automation off, Studio take per screen.
+	// The show: Clear every screen, Clear all (was PANIC), Automation off, Studio take per screen.
 	const show = [
-		add('clear_all', { name: 'Clear all', style: style('Clear all'), steps: press('clear_all', {}), feedbacks: [] }),
+		add('clear_all', {
+			name: 'Clear every screen',
+			style: style('Clear every screen'),
+			steps: press('clear_all', {}),
+			feedbacks: [],
+		}),
 		add('panic', {
-			name: 'PANIC',
-			style: style('PANIC', { color: Colors.program }),
+			name: 'Clear all',
+			style: style('Clear all', { color: Colors.program }),
 			steps: press('panic', {}),
 			feedbacks: [],
 		}),
