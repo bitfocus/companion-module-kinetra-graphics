@@ -38,7 +38,7 @@ as well as the emulator.
 - [ ] Sources: Next / Previous step the row; the button shows the current row.
 - [ ] Timers: Start / Pause / Reset; the button counts like the graphic on air, second for second.
 - [ ] Media: play / pause; time left counts down.
-- [ ] Clear all, PANIC, Automation off (amber while off).
+- [ ] Clear every screen, Clear all, Automation off (amber while off).
 
 **Actions with options**
 

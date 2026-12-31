@@ -46,7 +46,8 @@ project.
   optionally takes it. **Set fields (JSON)** sets several at once:
   `{"name": "Ingrid Vale", "title": "Host"}`.
 - **Run cue**, **GO (next cue)**: Kinetra's cues; GO runs the one after the last cue run.
-- **Clear screen**, **Clear all**, **PANIC** (everything off at once, no animation).
+- **Clear screen**, **Clear every screen** (each graphic plays out), **Clear all** (everything off at once,
+  no animation; called PANIC before, and buttons made with it keep working).
 - **Source: next / previous row**.
 - **Media**: play, pause, stop, restart or go to a time.
 - **Opacity / slider**: opacity, or one of the graphic's sliders, from 0 to 100 %.

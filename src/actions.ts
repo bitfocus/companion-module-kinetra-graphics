@@ -152,16 +152,18 @@ export function actionDefinitions(host: Host, s: State | null): CompanionActionD
 			callback: async (e) => run('clear_screen', { screen: e.options.screen }, 'Clear screen'),
 		},
 		clear_all: {
-			name: 'Clear all',
-			description: 'Every graphic on every screen off air',
+			name: 'Clear every screen',
+			description: 'Every graphic on every screen off air, each with its out-animation',
 			options: [],
-			callback: async () => run('clear_all', {}, 'Clear all'),
+			callback: async () => run('clear_all', {}, 'Clear every screen'),
 		},
+		// Called PANIC before Kinetra renamed it (owner 2026-12-08); the action id stays "panic" so
+		// existing buttons keep working.
 		panic: {
-			name: 'PANIC',
-			description: 'Everything off air at once, no animation',
+			name: 'Clear all',
+			description: 'Everything off air at once, no animation (was PANIC)',
 			options: [],
-			callback: async () => run('panic', {}, 'PANIC'),
+			callback: async () => run('panic', {}, 'Clear all'),
 		},
 		source_step: {
 			name: 'Source: next / previous row',
